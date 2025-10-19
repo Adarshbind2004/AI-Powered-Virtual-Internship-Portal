@@ -1,0 +1,25 @@
+AI-Powered-Virtual-Internship-Portal/
+│
+├── backend/
+│   ├── app.js                   # Backend server using Express.js
+│   ├── ai_models/
+│   │   └── recommendation.py   # Internship recommendation AI model
+│   ├── controllers/             # (To be developed) Backend controllers
+│   ├── models/                  # (To be developed) Backend models
+│   ├── routes/                  # (To be developed) API routes
+│   ├── middleware/              # (To be developed) Middleware functions
+│   └── config/                  # (To be developed) Configuration files
+│
+├── frontend/
+│   ├── public/                  # Static files
+│   ├── src/
+│   │   ├── components/          # (To be developed) React components
+│   │   ├── pages/               # (To be developed) React pages
+│   │   ├── services/            # (To be developed) API service calls
+│   │   └── App.js               # React main component
+│
+├── database/
+│   └── schema.sql               # (To be developed) Database schema file if using SQL
+│
+├── README.md                    # Project overview and setup instructions
+└── .gitignore                   # (To be added) Recommended to include node_modules, env files, etc.
